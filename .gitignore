@@ -1,0 +1,55 @@
+# ============================================================
+# Dữ liệu gốc, dữ liệu xử lý & tệp nặng / nhị phân
+# ============================================================
+data/
+*.csv
+*.parquet
+*.feather
+*.h5
+*.joblib
+*.pkl
+*.zip
+*.tar.gz
+
+# ============================================================
+# Tài liệu chuẩn bị thuyết trình & phản biện nội bộ (không công khai)
+# ============================================================
+presentation_script*.md
+qa_defense*.md
+**/presentation_script*.md
+**/qa_defense*.md
+docs/slide_review_*.md
+docs/team_handoff_modeling.md
+HANDOFF*.md
+
+# ============================================================
+# Tệp lưu trữ cục bộ / bản nháp / bản sao (giữ trên máy cá nhân)
+# ============================================================
+notebooks_archive/
+notebooks_final/
+notebooks/4-demo-gradio.ipynb
+notebooks/.keep
+figures/
+/Energy Theft Detection.pdf
+chu_de_4_bootstrap.pdf
+
+# ============================================================
+# Môi trường Python & Jupyter
+# ============================================================
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.env
+
+# ============================================================
+# IDE & Hệ điều hành
+# ============================================================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
